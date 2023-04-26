@@ -1,1 +1,1 @@
-.
+Durante el desarrollo de esta actividad presentamos problemas con el uso de la libreria adafruit-circuitpython-ssd1306 debido a que durante la exportacion de paqueteria en el codigo, el nombre no era el adecuado por el uso de mayusculas; ademas de que cometimos ortro error como poner el mismo nombre al proyecto. Esto nos permitio reconocer que python es un lenjuage 

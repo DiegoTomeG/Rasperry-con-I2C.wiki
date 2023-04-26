@@ -4,6 +4,6 @@ La comunicación de la tarjeta Raspberry pi4 con la pantalla es mediante el prot
 * pip3 install adafruit-circuitpython-ssd1306
 * sudo apt-get install python3-pil
 
-Basados en la disposición física de los pines de la Raspberry, se propuso el siguiente modelo de implementación en hardware: 
+Basados en la disposición física de los pines de la Raspberry, se propuso el siguiente modelo de implementación en hardware, que conectan las terminales SCL, SDA, GND y VCC del display a sus respectivos puertos: 
 
 ![image](https://user-images.githubusercontent.com/119818963/234440475-f1b406a4-15f6-46c1-9f30-da43d121316c.png)

@@ -64,3 +64,8 @@ def terminal():
 imprimeNombres()
 terminal()
 </pre></body></html>
+
+## Terminal
+A continuación se muestra la ejecución de la actividad desde la terminal. Primero se verifica la conexión del display y que la tarjeta lo reconozca. Después se escriben en el display los nombres de los integrantes del equipo, y por último se le pide al usuario escribir un mensaje a mostrar en pantalla: 
+
+![image](https://user-images.githubusercontent.com/119818963/234441514-e0284672-be1e-420a-ab81-ecad0531c13f.png)

@@ -1,4 +1,4 @@
-Este código tiene como objetivo imprimir en una pantalla OLED, utilizando la interfaz I2C, los nombres de algunas personas y recibir un mensaje desde el usuario para mostrarlo en la pantalla. En estas líneas se están importando las librerías necesarias para poder interactuar con la pantalla OLED y manejar la interfaz I2C, así como la librería PIL para crear imágenes y fuentes.
+El código tiene como objetivo el poder imprimir en una pantalla OLED los nombres de los integrantes utilizando la interfaz I2C y recibir un mensaje del usuario para poder mostrarlo en la pantalla.En las primeras líneas estamos importando las librerías necesarias para poder interactuar con la pantalla OLED y poder hacer uso de la interfaz I2C, así como la librería PIL para la creación de imágenes y fuentes.
 
 <html><body><pre>
 #Actividad I2C
@@ -10,7 +10,7 @@ import adafruit_ssd1306
 import time
 </pre></body></html>
 
-Aquí se están inicializando la interfaz I2C y la pantalla OLED con sus respectivas dimensiones. Después se está limpiando la pantalla y mostrándola. Al igual que con el width y el height se utilizan para las dimensiones de la pantalla
+A continuación vamos a inicializar la interfaz I2C y la pantalla OLED con sus respectivas dimensiones, después se está limpiando la pantalla y mostrándola con el "show". Al igual que con el width y el height se utilizan para las dimensiones de la pantalla
 
 <html><body><pre>
 i2c = busio.I2C(SCL, SDA)
@@ -21,7 +21,7 @@ width = disp.width
 height = disp.height
 </pre></body></html>
 
-En esta función se está creando una nueva imagen con el tamaño de la pantalla y se está dibujando un rectángulo y los nombres de algunas personas utilizando una fuente por defecto. Luego se muestra la imagen en la pantalla, se espera 2 segundos y se borra la imagen para mostrar el siguiente nombre.
+Esta función ayuda para la creación de una nueva imagen con el tamaño de la pantalla, al igual se estará dibujando un rectángulo y los nombres de los integrantes de nuestro equipo utilizando una fuente por defecto. Posteriormente se muestra la imagen en la pantalla, se espera 2 segundos con el time.sleep y se borra la imagen para mostrar el siguiente nombre y así consecutivamente hasta que se muestren todos los nombres en la pantalla.
 
 <html><body><pre>
 def imprimeNombres():
@@ -48,7 +48,7 @@ def imprimeNombres():
     disp.show()
 </pre></body></html>
 
-En esta función se está creando una nueva imagen y se está dibujando un rectángulo. Se pide al usuario que ingrese un mensaje y se dibuja el mensaje en la imagen. Luego se muestra la imagen en la pantalla. Aquí se está llamando a las funciones "imprimeNombres()" y "terminal()" para que se ejecuten y se muestren los nombres y el mensaje ingresado por el usuario en la pantalla OLED.
+Esta función está creando una nueva imagen y se dibujando también un rectángulo, principalmente esta función va a pedir al usuario que ingrese un mensaje y se dibujará el mensaje en la imagen para poder hacer que se muestre esta imagen con el mensaje en la pantalla. Podemos observar que finalmente se está llamando a las funciones "imprimeNombres()" y "terminal()" para que se puedan ejecutar y se muestren todos los nombres de los usuarios y después se muestre el mensaje ingresado por el usuario en la pantalla OLED.
 
 <html><body><pre>
 def terminal():
